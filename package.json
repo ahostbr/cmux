@@ -13,5 +13,8 @@
     "@opentui/core": "^0.1.106",
     "vercel": "^50.9.5"
   },
-  "license": "GPL-3.0-or-later"
+  "license": "GPL-3.0-or-later",
+  "overrides": {
+    "cross-spawn": "^7.1.0"
+  }
 }
